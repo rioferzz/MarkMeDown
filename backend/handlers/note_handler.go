@@ -1,11 +1,10 @@
 package handlers
 
 import (
-"net/http"
-"strconv"
-"markmedown/models"
-"markmedown/services"
-"github.com/gin-gonic/gin"
+	"net/http"
+	"strconv"
+	"markmedown/services"
+	"github.com/gin-gonic/gin"
 )
 
 type NoteHandler struct {

@@ -1,7 +1,11 @@
-import { Link, Outlet } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 
-const Layout = () => {
+interface LayoutProps {
+  children: React.ReactNode
+}
+
+const Layout = ({ children }: LayoutProps) => {
   const { logout } = useAuth()
   return (
     <div className="flex h-screen bg-gray-50">
@@ -16,7 +20,7 @@ const Layout = () => {
         </button>
       </aside>
       <main className="flex-1 p-6 overflow-auto">
-        <Outlet />
+        {children}
       </main>
     </div>
   )
