@@ -1,4 +1,4 @@
-﻿module markmedown
+module markmedown
 
 go 1.21
 
