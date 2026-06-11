@@ -1,4 +1,4 @@
-﻿CREATE DATABASE IF NOT EXISTS markmedown;
+CREATE DATABASE IF NOT EXISTS markmedown;
 USE markmedown;
 
 CREATE TABLE IF NOT EXISTS users (
