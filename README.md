@@ -21,8 +21,8 @@ Backend: **Go + Gin** (Clean Architecture) · Frontend: **TypeScript + React + T
     | Parts | Docker | Deployed |
     |----------|--------|------|
     | Frontend | http://localhost:13006 | http://md.yoyalabs.com |
-    | API Base | http://localhost:18086/api/v1 | http://md.yoyalabs.com/api/v1 |
-    | Swagger  | http://localhost:18086/swagger/index.html | http://md.yoyalabs.com/swagger/index.html |
+    | API Base | http://localhost:18086/api/v1 | http://mdbe.yoyalabs.com/api/v1 |
+    | Swagger  | http://localhost:18086/swagger/index.html | http://mdbe.yoyalabs.com/swagger/index.html |
 
 ---
 
