@@ -17,9 +17,12 @@ Backend: **Go + Gin** (Clean Architecture) · Frontend: **TypeScript + React + T
    docker-compose up -d
    ```
 4. **Access**:
-   - Frontend : [http://localhost:13006](http://localhost:13006)
-   - API Base : [http://localhost:18086/api/v1](http://localhost:18086/api/v1)
-   - Swagger  : [http://localhost:18086/swagger/index.html](http://localhost:18086/swagger/index.html)
+
+    | Parts | Docker | Deployed |
+    |----------|--------|------|
+    | Frontend | http://localhost:13006 | http://md.yoyalabs.com |
+    | API Base | http://localhost:18086/api/v1 | http://md.yoyalabs.com/api/v1 |
+    | Swagger  | http://localhost:18086/swagger/index.html | http://md.yoyalabs.com/swagger/index.html |
 
 ---
 
