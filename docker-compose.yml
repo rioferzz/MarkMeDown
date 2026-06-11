@@ -28,7 +28,7 @@ services:
       DB_NAME: markmedown
       JWT_SECRET: super-secret-key
     ports:
-      - "8080:8080"
+      - "18086:8080"
     depends_on:
       - db
     mem_limit: 64m
@@ -39,7 +39,7 @@ services:
     container_name: markmedown-frontend
     restart: unless-stopped
     ports:
-      - "3000:80"
+      - "13006:80"
     depends_on:
       - backend
     mem_limit: 32m
