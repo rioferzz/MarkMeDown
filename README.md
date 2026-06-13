@@ -12,6 +12,9 @@ Backend: **Go + Gin** (Clean Architecture) · Frontend: **TypeScript + React + T
 
 1. **Install Docker** and Docker Compose.
 2. **Clone** this repository.
+   ```bash
+   git clone https://github.com/rioferzz/MarkMeDown.git .
+   ```
 3. **Start all services** (database, backend, frontend):
    ```bash
    docker-compose up -d
@@ -25,6 +28,12 @@ Backend: **Go + Gin** (Clean Architecture) · Frontend: **TypeScript + React + T
     | Swagger  | http://localhost:18086/swagger/index.html | http://mdbe.yoyalabs.com/swagger/index.html |
 
 ---
+
+<td align="center" width="33%">
+  <img src="Untitled.jpg" width="100%" style="border-radius:8px" alt="CNC Machining" /><br/>
+  <b>Image Title</b><br/>
+  <sub>Image sub title</sub>
+</td>
 
 ## Features
 
