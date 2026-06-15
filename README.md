@@ -5,20 +5,30 @@
 # MarkMeDown
 
 Full‑stack **Notes Management System** with live Markdown rendering.  
-Backend: **Go + Gin** (Clean Architecture) · Frontend: **TypeScript + React + Tailwind** · Database: **MariaDB**.
+Backend: **Go + Gin** · Frontend: **TypeScript + React + Tailwind** · Database: **MariaDB**.
 
 
 ## Quick Start
 
 1. **Install Docker** and Docker Compose.
 2. **Clone** this repository.
+
    ```bash
    git clone https://github.com/rioferzz/MarkMeDown.git .
    ```
+
 3. **Start all services** (database, backend, frontend):
+
+Adjust with what containerization you use. 
+If you use Docker
    ```bash
    docker-compose up -d
    ```
+If you use Podman
+  ```bash
+   podman compose up -d
+   ```
+
 4. **Access**:
 
     | Parts | Docker | Deployed |
@@ -26,14 +36,15 @@ Backend: **Go + Gin** (Clean Architecture) · Frontend: **TypeScript + React + T
     | Frontend | http://localhost:13006 | http://md.yoyalabs.com |
     | API Base | http://localhost:18086/api/v1 | http://mdbe.yoyalabs.com/api/v1 |
     | Swagger  | http://localhost:18086/swagger/index.html | http://mdbe.yoyalabs.com/swagger/index.html |
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\pro_quickstart.png" width="40%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>BE & FE Running using docker</b><br/>
+      <sub>docker-compose up -d</sub>
+    </td>
 
----
 
-<td align="center" width="33%">
-  <img src="Untitled.jpg" width="100%" style="border-radius:8px" alt="CNC Machining" /><br/>
-  <b>Image Title</b><br/>
-  <sub>Image sub title</sub>
-</td>
+
 
 ## Features
 
@@ -96,3 +107,18 @@ Backend: **Go + Gin** (Clean Architecture) · Frontend: **TypeScript + React + T
 
 
 
+<table width="100%">
+  <tr>
+    <td align="center" width="40%">
+      <img src="images/pro_resource_docker.jpeg" width="100%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>Applied setting in VPS</b><br/>
+      <sub>Limit resource usage</sub>
+    </td>
+    <td align="center" width="40%">
+      <img src="images/pro_resource_docker.jpeg" width="100%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>Applied setting in VPS</b><br/>
+      <sub>Limit resource usage</sub>
+    </td>
+    <td width="20%"></td> <!-- empty cell for spacing -->
+  </tr>
+</table>
