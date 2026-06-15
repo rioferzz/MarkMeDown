@@ -14,13 +14,61 @@ Membangun aplikasi Notes Management System berbasis REST API yang menerapkan pra
 ## 1. Fitur Wajib
 ### Authentication
 * Register
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\1_register.png" width="40%" style="border-radius:8px" alt="Register" /><br/>
+    </td>
 * Login
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\2_login.png" width="40%" style="border-radius:8px" alt="Register" /><br/>
+    </td>
 * Logout
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\4_Logout.png" width="40%" style="border-radius:8px" alt="Register" /><br/>
+    </td>
 * JWT Authentication
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\3.1_JWT_correct.png" width="40%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>Wrong auth</b><br/>
+      <sub>Unauthorized</sub>
+    </td>
+
+    </td>
+    <td width="20%"></td> <!-- empty cell for spacing -->
+  </tr>
+
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\3.1_JWT_correct.png" width="40%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>Correct auth</b><br/>
+      <sub>Authorized</sub>
+    </td>
+
 
 ### User Management
 * User hanya dapat mengakses data miliknya sendiri
-
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\5_inside_login.png" width="40%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>1. Make 2 different account for testing.</b><br/>
+    </td>
+  <tr>
+    <td align="center" width="40%">
+      <img src="images\5.1_inside_login_token.png" width="40%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>2. Both login and save the tokens.</b><br/>
+    </td>
+      <td align="center" width="40%">
+      <img src="images\5.2_inside_a_note_b_fail_read.png" width="40%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>3. User A create notes. User B try acces it notes, and will failed.</b><br/>
+    </td>
+      <td align="center" width="40%">
+      <img src="images\5.3_inside_test_read_cross.png" width="40%" style="border-radius:8px" alt="Applied setting in VPS" /><br/>
+      <b>4. Bob's create notes and see his list. While Alice read her owns.</b><br/>
+    </td>
+    
 ### Notes Management
 * Create Note
 * Get All Notes (Pagination)
